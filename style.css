@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg, #fff1f5, #fef6e4);
+  color: #4a3f35;
+}
+
+.opening {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.opening h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+button, .link-button {
+  padding: 10px 22px;
+  border-radius: 20px;
+  background-color: #f4a7b9;
+  color: white;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+button:hover, .link-button:hover {
+  background-color: #e38fa3;
+}
+
+.hidden {
+  display: none;
+}
+
+main {
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.center {
+  text-align: center;
+}
+
+.box {
+  margin-top: 15px;
+  padding: 15px;
+  background-color: #fff7e6;
+  border-radius: 15px;
+}
+
+/* PHOTO PAGE - US, IN PAGES */
+
+.photo-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.photo-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 600px; /* biar nggak terlalu melebar */
+}
+
+.photo-wrapper img {
+  width: 50%;
+  max-width: 260px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.photo-desc {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 0.95rem;
+  opacity: 0.85;
+  max-width: 500px;
+}
